@@ -1,0 +1,6 @@
+{
+  "name": "TebeagStoryboard",
+  "description": "AI-powered YouTube Storyboard & Video Script Generator to create viral ideas, scripts, characters, scenes, storyboards, and prompts in minutes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
